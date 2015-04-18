@@ -8,6 +8,8 @@ There are two main functions of the mod:
 
 * Modpack authors can provide additional information about the pack, such as name, authors, credits, and website link.  This information will be recorded in the output log.  Furthermore, this information will be given to a player when the log into a server hosting the modpack as well as being available via the `/modpackinfo` command.
 
+Though it is expected that ModpackInfo will be provided as part of a modpack it is not strictly required.  ModpackInfo can run server side without the need of having it installed on the client.  ModpackInfo can easily be dropped into an existing 1.7.10 server installation without requiring client updates.
+
 ### The Log File
 
 ModpackInfo will record an output log in the `./minecraft` directory after the modpack is loaded.  The name of the file and it's format can be changed by settings in the `mpinfo.cfg` file.  Regardless, the file name prefix will always be `ModpackInfo`.
