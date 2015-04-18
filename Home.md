@@ -1,6 +1,8 @@
 ### Introduction
 
-Thanks for considering the Minecraft mod ModpackInfo.  This mod is intended as an aid for constructing Minecraft 1.7.10 modpacks.  There are two main functions of the mod:
+Thanks for considering the Minecraft mod ModpackInfo.  This mod is intended as an aid for constructing Minecraft 1.7.10 modpacks.
+
+There are two main functions of the mod:
 
 * Once the modpack is loaded in Minecraft, the mod will collect metadata provided by the mod authors and record them in an external log file.  This metadata is comprised of the modpack name, description, credits, authors, and website links.
 
