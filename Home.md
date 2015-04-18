@@ -46,4 +46,4 @@ Below is a sample log file output in `text` mode:
 
 ### Disclaimers
 
-A lot of mod authors require written permission, attribution, and/or links back to websites or forum posts as part of the permissions to use a mod in a modpack.  Though this mod helps out a great deal with collecting this information, the data is only as good as the mod authors provide through the Forge framework.  Modpack authors still have the responsibility to review the information and follow the "publish" requirements of the various mods to ensure that the modpack is compliant.
+Mod authors will sometimes require written permission, attribution, and/or links back to websites or forum posts as part of the permissions to use a mod in a modpack.  Though ModpackInfo helps out a great deal with collecting this information, the data is only as good as the mod provide through the Forge framework.  Modpack authors still have the responsibility to review the information and follow the "publish" requirements of the various mods to ensure that the modpack is compliant.
