@@ -6,7 +6,7 @@ There are two main functions of the mod:
 
 * Once the modpack is loaded in Minecraft, the mod will collect metadata provided by the mods and record them in an external log file.  This metadata is comprised of the modpack name, description, credits, authors, and website links.
 
-* Modpack authors can provide additional information about the pack, such as name, authors, credits, and website link.  This information will be recorded in the output log.  Furthermore, this information will be given to a player when the log into a server hosting the modpack as well as being available via the /modpackinfo command.
+* Modpack authors can provide additional information about the pack, such as name, authors, credits, and website link.  This information will be recorded in the output log.  Furthermore, this information will be given to a player when the log into a server hosting the modpack as well as being available via the `/modpackinfo` command.
 
 ### The Log File
 
