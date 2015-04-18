@@ -1,5 +1,3 @@
-## Configuration
-
 The configuration file for the mod is straight forward.  Each of the sections are outlined below.  The configuration file can be found at `./minecraft/config/mpinfo.cfg`.
 
 ### BBCode Attributes
